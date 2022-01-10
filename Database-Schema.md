@@ -15,7 +15,7 @@
 | userId         | int         | NOT NULL FK -> Users(id) |
 | albumId        | int         | FK -> Albums(id)         |
 | photoUrl       | varchar(999)| NOT NULL                 |
-| description    | varchar(256)|                          |
+| description    | text        |                          |
 | createdAt      | timestamp   | NOT NULL                 |
 | updatedAt      | timestamp   | NOT NULL                 |
 
