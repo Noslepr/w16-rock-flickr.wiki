@@ -8,13 +8,13 @@
 | createdAt      | timestamp   | NOT NULL |
 | updatedAt      | timestamp   | NOT NULL |
 
-# images
+# photos
 | column         | datatype    | details                  |
 |----------------|-------------|--------------------------|
 | id             | int         | NOT NULL                 |
 | userId         | int         | NOT NULL FK -> Users(id) |
 | albumId        | int         | FK -> Albums(id)         |
-| imageUrl       | varchar(999)| NOT NULL                 |
+| photoUrl       | varchar(999)| NOT NULL                 |
 | description    | varchar(256)|                          |
 | createdAt      | timestamp   | NOT NULL                 |
 | updatedAt      | timestamp   | NOT NULL                 |
@@ -24,7 +24,7 @@
 |----------------|-------------|--------------------------|
 | id             | int         | NOT NULL                 |
 | userId         | int         | NOT NULL FK -> Users(id) |
-| imageId        | int         | NOT NULL FK -> Images(id)|
+| photoId        | int         | NOT NULL FK -> Photos(id)|
 | comment        | text        | NOT NULL                 |
 | createdAt      | timestamp   | NOT NULL                 |
 | updatedAt      | timestamp   | NOT NULL                 |
